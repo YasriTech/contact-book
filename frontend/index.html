@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Book</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="container">
+    <header class="topbar">
+      <div>
+        <p class="eyebrow">PERSONAL ORGANIZER</p>
+        <h1>Contact Book</h1>
+        <p class="subtitle">Keep all your important contacts in one place.</p>
+      </div>
+      <div class="count-card"><span id="contactCount">0</span><small>Contacts</small></div>
+    </header>
+
+    <section class="panel">
+      <h2 id="formTitle">Add a contact</h2>
+      <form id="contactForm">
+        <input type="hidden" id="contactId">
+        <div class="form-grid">
+          <label>Full name<input id="name" type="text" placeholder="e.g. Amina Juma" required maxlength="100"></label>
+          <label>Phone number<input id="phone" type="tel" placeholder="+255..." required maxlength="30"></label>
+          <label>Email address<input id="email" type="email" placeholder="name@example.com" maxlength="120"></label>
+          <label>Address<input id="address" type="text" placeholder="City or address" maxlength="180"></label>
+        </div>
+        <div class="actions">
+          <button class="primary" type="submit" id="saveButton">Save contact</button>
+          <button class="secondary hidden" type="button" id="cancelButton">Cancel edit</button>
+        </div>
+      </form>
+    </section>
+
+    <section class="list-section">
+      <div class="list-heading">
+        <div><h2>Your contacts</h2><p>Search or manage your saved contacts.</p></div>
+        <input id="search" class="search" type="search" placeholder="Search contacts...">
+      </div>
+      <p id="status" class="status" role="status"></p>
+      <div id="contactList" class="contact-list"></div>
+    </section>
+    <footer>Contact Book • PHP & MySQL demo project</footer>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
